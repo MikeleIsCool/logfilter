@@ -35,7 +35,6 @@ core_online/    Live UDP listener (syslog_server.py) + per-record pipeline
                 (live_engine.py)
 forwarder/      QUdpSocket-based CEF forwarder to remote SIEM
 ui/             PyQt6 GUI (main_window.py, offline_tab.py, online_tab.py)
-tools/          syslog_sender.py — synthetic syslog generator for demos
 ```
 
 ---

@@ -46,3 +46,7 @@ online_snapshot.xlsx
 !sample_logs/*.log
 test_*.log
 test_*.xlsx
+
+# ── Local dev helpers ───────────────────────────────────────────
+dev.py
+tools/

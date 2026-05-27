@@ -1,0 +1,48 @@
+# ── Python ──────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Virtual environments ────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── PyInstaller build artifacts ─────────────────────────────────
+build/
+dist/
+*.spec
+*.manifest
+
+# ── Built binaries (use GitHub Releases instead) ────────────────
+LogFilter.exe
+*.exe
+
+# ── IDE / editor ────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS junk ─────────────────────────────────────────────────────
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ── Claude Code local settings ──────────────────────────────────
+.claude/
+
+# ── Local test / snapshot artifacts ─────────────────────────────
+online_snapshot.xlsx
+*.log
+!sample_logs/*.log
+test_*.log
+test_*.xlsx

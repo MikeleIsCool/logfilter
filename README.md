@@ -16,10 +16,10 @@ Bachelor's thesis project.
   - Cisco IOS: BSD (`<PRI>Mmm dd HH:MM:SS host %FAC-SEV-MNEM: msg`), service sequence-numbers, local buffer (`*Mar 1 00:00:00.123 UTC:`)
   - MikroTik RouterOS: BSD, ISO 8601, local `/log print` format
 - **Normalizer** extracts typed fields (`src`, `dst`, `spt`, `dpt`, `proto`, `suser`, `act`) and routing/VPN state (OSPF, BGP, IPsec) into CEF.
-- **CEF (ArcSight Common Event Format)** output with proper severity mapping (syslog 0–7 → CEF 0–10), escape handling, and epoch-ms timestamps
-- **Brief Info** — captures real network state (link up/down, OSPF adjacency, logins) *independent* of the user severity filter
-- **Template-based aggregation** masks volatile parts (ports, hex IDs) but keeps identity (IPs, MACs) — typical compression x2.6–4.3 on realistic corpora
-- **Security exemption** — denied/drop/reject events bypass severity filtering (firewall denials never silently dropped)
+- **CEF (ArcSight Common Event Format)** output with proper severity mapping (syslog 0–7 -> CEF 0–10), escape handling, and epoch-ms timestamps
+- **Brief Info** - captures real network state (link up/down, OSPF adjacency, logins) *independent* of the user severity filter
+- **Template-based aggregation** masks volatile parts (ports, hex IDs) but keeps identity (IPs, MACs) - typical compression x2.6–4.3 on realistic corpora
+- **Security exemption** - denied/drop/reject events bypass severity filtering (firewall denials never silently dropped)
 - **PyQt6 GUI** with offline and online tabs, throttled UI updates for high-volume online mode (`SO_RCVBUF = 8 MB`)
 - **Reports**: XLSX (Summary, All events, Statistics, per-device sheets), JSON, CSV, raw CEF
 
@@ -91,4 +91,4 @@ CEF:0|Cisco|Syslog|1.0|auth|Login failed [user: guest] [Source: 10.0.16.93]|4|rt
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT - see [LICENSE](LICENSE).

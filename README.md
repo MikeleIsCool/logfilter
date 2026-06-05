@@ -18,9 +18,9 @@ Bachelor's thesis project.
 - **Normalizer** extracts typed fields (`src`, `dst`, `spt`, `dpt`, `proto`, `suser`, `act`) and routing/VPN state (OSPF, BGP, IPsec) into CEF.
 - **CEF (ArcSight Common Event Format)** output with proper severity mapping (syslog 0–7 -> CEF 0–10), escape handling, and epoch-ms timestamps
 - **Brief Info** - captures real network state (link up/down, OSPF adjacency, logins) *independent* of the user severity filter
-- **Template-based aggregation** masks volatile parts (ports, hex IDs) but keeps identity (IPs, MACs) - typical compression x2.6–4.3 on realistic corpora
+- **Template-based aggregation** masks volatile parts (ports, hex IDs) but keeps identity (IPs, MACs)
 - **Security exemption** - denied/drop/reject events bypass severity filtering (firewall denials never silently dropped)
-- **PyQt6 GUI** with offline and online tabs, throttled UI updates for high-volume online mode (`SO_RCVBUF = 8 MB`)
+- **PyQt6 GUI** with offline and online tabs, throttled UI updates for high-volume online mode 
 - **Reports**: XLSX (Summary, All events, Statistics, per-device sheets), JSON, CSV, raw CEF
 
 ---
